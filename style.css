@@ -1,0 +1,106 @@
+
+body{
+    background-image: url("./img/showcase.jpg");
+}
+h1{
+    color: white;
+    background-color: black;
+    text-align: center;
+}
+#rubrik{
+    color: black;
+    font-size: 5em;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #32b06f;
+    border: 5px solid black;
+    border-radius: 5px;
+    margin-left: 10%;
+    margin-right: 10%;
+    padding-top: 20px;
+}
+.artikel-1{
+border: 3px solid orangered;
+border-radius: 5px;
+background-color: lightgrey;
+padding-top: 10px;
+margin-right: 8%;
+margin-left: 5%;
+margin-top: 5%;
+}
+.artikel-2{
+    border: 3px solid lightskyblue;
+border-radius: 5px;
+background-color: lightgrey;
+padding-top: 10px;
+margin-right: 8%;
+margin-left: 5%;
+margin-top: 5%;
+}
+.artikel-3{
+border: 3px solid yellow;
+border-radius: 5px;
+background-color: lightgrey;
+padding-top: 10px;
+margin-right: 8%;
+margin-left: 5%;
+margin-top: 5%;
+margin-bottom: 6%;
+}
+.Red-Text{
+color: orangered;
+font-family: 'Courier New', Courier, monospace;
+font-weight: bolder;
+font-style: italic;
+border: 2px solid black;
+border-radius: 5px;
+background-color: white;
+margin-left: 2%;
+margin-right: 6%;
+padding-left: 6px;
+padding-top: 6px;
+padding-bottom: 6px;
+}
+.Blue-Text{
+color: lightskyblue;
+font-family: 'Courier New', Courier, monospace;
+font-weight: bolder;
+font-style: italic;
+border: 2px solid black;
+border-radius: 5px;
+background-color: white;
+margin-left: 2%;
+margin-right: 6%;
+padding-left: 6px;
+padding-top: 6px;
+padding-bottom: 6px;
+}
+.Yellow-Text{
+color: yellow;
+font-family: 'Courier New', Courier, monospace;
+font-weight: bolder;
+font-style: italic;
+border: 2px solid black;
+border-radius: 5px;
+background-color: white;
+margin-left: 2%;
+margin-right: 6%;
+padding-left: 6px;
+padding-top: 6px;
+padding-bottom: 6px;
+}
+.HTML{
+    font-weight: bolder;
+    text-align: center;
+}
+.CSS{
+    font-weight: bolder;
+    text-align: center;
+}
+.JS{
+    font-weight: bolder;
+    text-align: center;
+}
+
+.artikel-4{
+    margin-left: 30%;
+}
